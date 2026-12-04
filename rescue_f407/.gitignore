@@ -1,0 +1,17 @@
+# Generated build trees and IDE caches
+build/
+_host_test_build/
+config_default*/
+*.o
+*.obj
+*.elf
+*.hex
+*.map
+*.bin
+*.su
+*.d
+
+# Local rollback snapshots and flash dumps
+_before_*/
+_flash_*/
+*.ioc.bak-*
